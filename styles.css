@@ -1,4 +1,6 @@
 /* Dori portfolio — shared design tokens and homepage styles */
+@import url('https://fonts.googleapis.com/css2?family=Caudex:ital,wght@0,400;0,700;1,400;1,700&family=Short+Stack&display=swap');
+
 :root {
   /* Colors */
   --color-page: #f0ede8;
@@ -14,11 +16,11 @@
   --color-placeholder-text: #8d8880;
 
   /* Typography */
-  --font-body: "Trebuchet MS", "Avenir Next", Avenir, sans-serif;
-  --font-project-title: Georgia, "Times New Roman", serif;
-  --font-size-body: 1rem;
-  --font-size-intro: clamp(1.45rem, 3vw, 2.35rem);
-  --font-size-project-title: 1.15rem;
+    --font-body: "Short Stack";
+    --font-project-title: "Caudex";
+    --font-size-body: 1rem;
+    --font-size-intro: clamp(1.45rem, 3vw, 2.35rem);
+    --font-size-project-title: 1.15rem;
 
   /* Spacing and sizing */
   --page-gutter: clamp(1.25rem, 6vw, 5.5rem);
