@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f0ede8">
+  <meta name="description" content="Dori's design portfolio.">
+  <title>Dori — Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="homepage">
+    <!-- Header -->
+    <header class="site-header">
+      <!-- TODO: Add your preferred contact destination to this link. -->
+      <a class="contact-link" href="mailto:hello@example.com">CONTACT ME <span aria-hidden="true">↗</span></a>
+
+      <div class="intro">
+        <h1>Hi! I’m <span class="name"><span>D</span><span>O</span><span>R</span><span>I</span></span>,</h1>
+        <p>a designer that’s still developing</p>
+      </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav" aria-label="Main navigation">
+      <!-- TODO: Add the destination for the PLAY section/page. -->
+      <a href="#play">PLAY</a>
+      <a class="is-active" href="#work" aria-current="page">WORK</a>
+      <!-- TODO: Add the destination for the ABOUT section/page. -->
+      <a href="#about">ABOUT</a>
+    </nav>
+
+    <!-- Project cards, ordered left to right -->
+    <section class="projects" id="work" aria-label="Selected projects">
+      <article class="project-card project-card--left">
+        <a class="project-card__link" href="#rush-hour">
+          <div class="project-card__visual">
+            <div class="image-placeholder" aria-hidden="true">
+              <span class="placeholder-filename">rush-hour.jpg</span>
+              <span class="placeholder-ratio">4:5</span>
+            </div>
+            <!-- TODO: Add image assets/images/home/rush-hour.jpg (4:5). -->
+            <img src="assets/images/home/rush-hour.jpg" alt="Rush Hour project preview">
+          </div>
+          <div class="project-card__caption">
+            <h2>Rush Hour</h2>
+            <p>Turn your focus sessions into a timelapse</p>
+          </div>
+        </a>
+      </article>
+
+      <article class="project-card project-card--middle">
+        <a class="project-card__link" href="#drawn-to-deception">
+          <div class="project-card__visual">
+            <div class="image-placeholder" aria-hidden="true">
+              <span class="placeholder-filename">drawn-to-deception.jpg</span>
+              <span class="placeholder-ratio">4:5</span>
+            </div>
+            <!-- TODO: Add image assets/images/home/drawn-to-deception.jpg (4:5). -->
+            <img src="assets/images/home/drawn-to-deception.jpg" alt="Drawn to Deception project preview">
+          </div>
+          <div class="project-card__caption">
+            <h2>Drawn to Deception</h2>
+            <p>A Social Deduction Drawing Game</p>
+          </div>
+        </a>
+      </article>
+
+      <article class="project-card project-card--right">
+        <a class="project-card__link" href="terracope.html">
+          <div class="project-card__visual">
+            <div class="image-placeholder" aria-hidden="true">
+              <span class="placeholder-filename">terracope.jpg</span>
+              <span class="placeholder-ratio">4:5</span>
+            </div>
+            <!-- TODO: Add image assets/images/home/terracope.jpg (4:5). -->
+            <img src="assets/images/home/terracope.jpg" alt="Terracoope project preview">
+          </div>
+          <div class="project-card__caption">
+            <h2>Terracoope</h2>
+            <p>Learn coping skills one plant at a time.</p>
+          </div>
+        </a>
+      </article>
+    </section>
+
+    <!-- TODO: Add the PLAY and ABOUT sections when their content is ready. -->
+  </main>
+</body>
+</html>
